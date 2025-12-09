@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Cypher Softwares</div>
+        
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn">🌙</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Duah Evans</span></h1>
+            <p>I am a Frontend Developer building clean web experiences.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Hello! I am a passionate developer starting my journey in tech. I love turning designs into working code using HTML and CSS.</p>
+                <p>When I'm not coding, you can find me learning new technologies or exploring creative designs.</p>
+            </div>
+            <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            
+            <div class="card">
+                <div class="card-content">
+                    <h3>Movie Review Site</h3>
+                    <p>A static website listing my favorite movies using HTML lists and tables.</p>
+                    <a href="https://cyphersoftware.netlify.app/" class="card-link">View Code &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>Personal Portfolio</h3>
+                    <p>The website you are looking at right now! Built with semantic HTML5.</p>
+                    <a href="#" class="card-link">View Code &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>Tribute Page</h3>
+                    <p>A tribute page for a famous historical figure using CSS Grid layouts.</p>
+                    <a href="#" class="card-link">View Code &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+         <h2 class="contact-head">Let's Work Together</h2>
+        <p class="contact-detail">Have a project in mind? Send me a message!</p>
+
+        <form action="success.html" method="POST" class="contact-form" data-netlify="true">
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter Your Name..." autocomplete="name">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" required placeholder="Enter Your Email..." autocomplete="email">
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Type Your Message..." autocomplete="on"></textarea>
+            </div>
+            
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+    </section>
+
+    <section id="footer" class="footer"> 
+
+        <div class="socials">
+            <p>&copy; 2025 Cypher. <br>Built with HTML & CSS.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
